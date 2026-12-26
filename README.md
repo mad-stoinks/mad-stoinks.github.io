@@ -1,2 +1,2 @@
-# McElroy_Recipes.github.io
+# mad-stoinks.github.io
 Family recipes hosted so everyone can access them
