@@ -1,6 +1,41 @@
-body {
-  max-width: 800px;
-  margin: 40px auto;
-  padding: 0 20px;
-  font-family: Arial, sans-serif;
-}
+img {
+    width: 200px;
+    height: 200px;
+    border-radius: 100px;
+    /* float: left; */
+    margin-right: 20px;
+  }
+  p.imagetitle {
+    font-weight: bold;
+    text-align: center;
+  }
+  em{
+    color: red;
+    font-style: italic;
+  }
+  body {
+    background-image: url('images/Backrground.jpg');
+  }
+  p.fantasy { 
+    font-family: Copperplate; 
+    font-size: medium;
+    /* display: inline-block; */
+    padding: 0.25em 0;
+    background: #215c06;
+    color: #fccce8;
+  }
+  h1 {
+    font-family: 'Franklin Gothic Medium';
+    font-size: xx-large;
+    color: darkred;
+    text-align: center;
+  }
+  h2 {
+      text-align: center;
+  }
+  .right {
+    text-align: right;
+  }
+  button {
+    color: blue;
+  }
